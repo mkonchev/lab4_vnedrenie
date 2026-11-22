@@ -1,0 +1,9 @@
+{
+  "jira_base_url": "https://issues.apache.org/jira",
+  "project": "KAFKA",
+  "max_issues": 1500,
+  "cache_path": "data/issues_cache.json",
+  "output_dir": "output",
+  "timeout_sec": 60,
+  "verify_ssl": true
+}
